@@ -47,4 +47,4 @@ I am actively looking for opportunities in Cybersecurity and Information Securit
 📫 Connect With Me
 
 - GitHub: https://github.com/dsandhyarani67-maker
-- LinkedIn: Add your LinkedIn profile URL
+- LinkedIn: https://www.linkedin.com/in/sandhya-rani-dumpala-b3193a310?utm_source=share_via&utm_content=profile&utm_medium=member_android
